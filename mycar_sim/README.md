@@ -9,6 +9,20 @@ A DonkeyCar 5.4 car folder that drives the Unity splat sim (`../unity/`) instead
 | `donkey_track2.py` | registers the gym ids `donkey-track2-v0` and `donkey-dataset1-v0` (gym-donkeycar has one id per scene) |
 | `manage.py`, `config.py`, `train.py`, `calibrate.py` | stock DonkeyCar templates |
 
+## Quick start (Windows, prebuilt sim)
+
+1. Download `robocar_splat_sim_windows.zip` from the [sim-assets-2026-12-09 release](https://github.com/UCSD-Silberman-Classes-and-Projects/UCSD-ECEMAE148-FALL_26-Final_Project-Team-9/releases/tag/sim-assets-2026-12-09)
+   and unzip it, for example to `C:\Users\<you>\Downloads\`. You get `DonkeycarSim\donkey_sim.exe`.
+2. Install DonkeyCar 5.4 with the sim extras in a conda env (`pip install donkeycar[pc]` and `gym-donkeycar`).
+3. In `myconfig.py`, set `DONKEY_SIM_PATH` to that `donkey_sim.exe` and `SIM_TRACK` to `"dataset1"` or `"track2"`.
+4. `conda activate donkey`, `cd mycar_sim`, `python manage.py drive`. The sim window opens by itself and loads the
+   track (about 20 s). Open http://localhost:8887 and drive with the on-screen joystick or the keyboard (I/J/K/L).
+5. To let a trained model drive: `python manage.py drive --model models/<name>.h5`, then pick **Local Pilot** in the
+   web page's mode menu.
+
+To drive the Unity game by hand without DonkeyCar, just run `donkey_sim.exe`, click a track, and use the arrow keys
+or W/A/S/D.
+
 ## Use
 
 1. Build the sim (`../unity/README.md`, Part 1), or use an existing build. Set `DONKEY_SIM_PATH` in `myconfig.py`

@@ -18,8 +18,8 @@ Everything runs in WSL2 Ubuntu with conda env `splat` (nerfstudio, gsplat, COLMA
 |---|---|---|---|
 | `track` | first track capture (OAK frames, tar) | see its README | first tests |
 | `track2` | courtyard at night, OAK frames | 24.0 | Unity `track2` scene |
-| `dataset1` | ROS 2 MCAP bag in a tar (15 min, 2,529 keyframes) | 25.4 | Unity `dataset1` scene, Isaac `sim_scene_swept.usda` |
-| `track_combo` | dataset1 + phone walk-through IMG_5932, tone-matched | 25.2 on the car's views; much cleaner floor off the line | Isaac default `sim_scene_combo.usda` |
+| `dataset1` | ROS 2 MCAP bag in a tar (15 min, 2,529 keyframes) | 25.4 | Isaac `sim_scene_swept.usda` |
+| `track_combo` | dataset1 + phone walk-through IMG_5932, tone-matched | 25.2 on the car's views; much cleaner floor off the line | Unity `dataset1` scene (since 2026-12-09), Isaac default `sim_scene_combo.usda` |
 
 ## Pipeline (`scripts/`)
 

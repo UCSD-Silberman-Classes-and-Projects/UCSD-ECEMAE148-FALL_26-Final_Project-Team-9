@@ -16,3 +16,7 @@ dataset1 (the car's own OAK frames) retrained together with the phone video `IMG
 - PC files: `C:\Users\cngam\track_combo_splat_model\tonematched\track_splat_metric.ply` (52 MB) and
   `track_splat_metric_swept.ply` (floaters removed). In Isaac: `track_combo_splat_swept.usdc`,
   `track_scene_combo.usda`, `sim_scene_combo.usda` (the default scene).
+- Unity: since 2026-12-09 the `dataset1` scene loads `track_splat_metric_swept.ply`, renamed to
+  `dataset1_splat_metric.ply` in `StreamingAssets/` (release asset `track_combo_splat_metric_swept.ply`). Same world
+  frame as dataset1 (1.7 cm apart), so the scene's path files did not change. The U-turn floor is less smeared than
+  dataset1's, on the line and off it. Models trained on the old dataset1 scene need new sim laps to benefit.

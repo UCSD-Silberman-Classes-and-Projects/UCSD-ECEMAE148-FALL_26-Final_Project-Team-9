@@ -46,9 +46,9 @@ GitHub refuses files over 100 MB, and these would make every clone hundreds of M
 
 | File | Size | PC location | Needed by |
 |---|---|---|---|
-| `track_splat_metric.ply` (dataset1) | 67 MB | `dataset1_splat_model\` | Unity `dataset1` (rename to `dataset1_splat_metric.ply`), Isaac rebuild |
+| `track_splat_metric.ply` (dataset1) | 67 MB | `dataset1_splat_model\` | Isaac rebuild (was the Unity `dataset1` splat until 2026-12-09) |
 | `track_splat_metric.ply` (track2) | 118 MB | `track2_splat_model\` | Unity `track2` |
-| `track_splat_metric.ply` (track_combo, tone-matched) | 52 MB | `track_combo_splat_model\tonematched\` | Isaac rebuild |
+| `track_splat_metric_swept.ply` (track_combo, tone-matched) | 52 MB | `track_combo_splat_model\tonematched\` | Unity `dataset1` (rename to `dataset1_splat_metric.ply`), Isaac rebuild |
 | `track_combo_splat_swept.usdc`, `track_dataset1_splat*.usdc` | 52-67 MB each | `isaac_assets\usd\` | Isaac scenes (`ros2/pc/isaac/usd/*.usda`) |
 | `cone_*_splat.usdc`, `chair_*_splat.usdc`, `robocar_splat.usdc` | 2-21 MB each | `isaac_assets\usd\` | Isaac obstacles |
 | People characters and animations | 260 MB | `isaac_assets\people\` | `--people` (rebuild with `tools/get_people.sh` + `retarget_bake.py`) |
@@ -56,4 +56,4 @@ GitHub refuses files over 100 MB, and these would make every clone hundreds of M
 | Built Unity sim (`donkey_sim.exe` + data) | 860 MB | `Downloads\DonkeycarSim\` | `mycar_sim` (`DONKEY_SIM_PATH`) |
 | Isaac Sim 6.2.0 | 10.5 GB zip | `C:\isaacsim` | the Isaac sim |
 
-**Download:** the splats (`.ply`), all Isaac scenes (`isaac_usd.zip`) and the built Unity sim (`robocar_splat_sim_windows.zip`) are in the GitHub Release [sim-assets-2026-12-09](https://github.com/lililen/ECE-MAE148---Fall-2026---Team-9/releases/tag/sim-assets-2026-12-09). Its notes say where each file goes. Not uploaded: Isaac people, the phone videos, Isaac Sim itself.
+**Download:** the splats (`.ply`), all Isaac scenes (`isaac_usd.zip`) and the built Unity sim (`robocar_splat_sim_windows.zip`) are in the GitHub Release [sim-assets-2026-12-09](https://github.com/UCSD-Silberman-Classes-and-Projects/UCSD-ECEMAE148-FALL_26-Final_Project-Team-9/releases/tag/sim-assets-2026-12-09). Its notes say where each file goes. Not uploaded: Isaac people, the phone videos, Isaac Sim itself.
